@@ -22,7 +22,7 @@
 the period and the end date of the period as a parameter. Enter the results in a special table.
  - 6. A function that outputs information about the results of its sale for the specified period`(*)` using the specified compact code.
   
-  The buyer can find out the information: data only-see the item marked with `(*)` `(asterisk)` below.
+  The items marked with an asterisk`(*)` are what information the buyer can find out.
 
 
 
